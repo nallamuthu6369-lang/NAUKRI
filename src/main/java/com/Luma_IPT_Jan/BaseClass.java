@@ -17,6 +17,8 @@ public class BaseClass {
 	}
 	private void method4() {
    System.out.println("method4");
+   
+   System.out.println("muthu da");
 	}
 	
 
